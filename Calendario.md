@@ -1,6 +1,7 @@
 Aqui van a ir los enpoinds del calendario de la aplicacion para cualquier cambio o duda usar whatsapp, en esta caso el de Alejandro
 
 # Creacion del calendario
+**No os preocupeis de parsearlo vosotros como no sabia como me mandabais las fechas he puesto esto, si me pasais un ejemplo de como os lo saca el DataPicker lo hago yo al recibir la peticion.**
 ```
 http://localhost:8080/IniciarC?Ini1=2021-09-11&Fin1=2022-02-11&Ini2=2022-02-12&Fin2=2022-06-11
 ```
